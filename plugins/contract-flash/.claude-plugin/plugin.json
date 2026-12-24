@@ -17,5 +17,9 @@
     "contract repository"
   ],
   "license": "MIT",
-  "privacyPolicyUrl": "https://contractflash.com/privacy"
+  "privacyPolicyUrl": "https://contractflash.com/privacy",
+  "repository": "https://github.com/contractflash/contract-flash-plugin",
+  "supportUrl": "https://contractflash.com/contact",
+  "documentationUrl": "https://contractflash.com/claude",
+  "termsOfServiceUrl": "https://contractflash.com/terms"
 }
