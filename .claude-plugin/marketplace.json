@@ -1,0 +1,7 @@
+{
+  "name": "contract-flash",
+  "owner": { "name": "Contract Flash", "email": "support@contractflash.com" },
+  "plugins": [
+    { "name": "contract-flash", "source": "./plugins/contract-flash", "description": "AI contract management from Claude: add contracts, track renewals, draft and send for signature." }
+  ]
+}

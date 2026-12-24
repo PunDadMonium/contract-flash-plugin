@@ -1,0 +1,21 @@
+{
+  "name": "contract-flash",
+  "displayName": "Contract Flash",
+  "version": "1.0.0",
+  "description": "AI contract management system (CLM) for small businesses: add contracts, track renewal and notice deadlines, answer questions with quoted clauses, draft from your own agreements and send for e-signature.",
+  "author": {
+    "name": "Contract Flash",
+    "url": "https://contractflash.com"
+  },
+  "homepage": "https://contractflash.com/claude",
+  "keywords": [
+    "contract management",
+    "contracts",
+    "clm",
+    "renewals",
+    "e-signature",
+    "contract repository"
+  ],
+  "license": "MIT",
+  "privacyPolicyUrl": "https://contractflash.com/privacy"
+}

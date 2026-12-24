@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "contract-flash": { "type": "http", "url": "https://contractflash.com/api/mcp/v1" }
+  }
+}
